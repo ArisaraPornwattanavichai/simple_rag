@@ -1,0 +1,40 @@
+Globex Cloud Suite - Product & Support Handbook
+
+Pricing Plans
+Globex Cloud Suite is offered in three tiers: Starter, Business, and Enterprise. The Starter plan
+is 990 THB per user per month and includes up to 5 projects and 10 GB of storage. The Business
+plan is 2,490 THB per user per month, includes unlimited projects, 100 GB of storage, and priority
+email support. The Enterprise plan is custom-priced and adds single sign-on (SSO), a dedicated
+account manager, and a 99.9% uptime service level agreement. All plans are billed monthly or
+annually, with a 15% discount for annual billing, and include a 14-day free trial with no credit
+card required.
+
+Data Security and Compliance
+All customer data is encrypted at rest using AES-256 and in transit using TLS 1.3. Globex Cloud
+Suite is SOC 2 Type II certified and undergoes an independent security audit every 12 months.
+Enterprise customers may request a signed Data Processing Agreement (DPA) and can choose to have
+their data hosted in either the Singapore or Frankfurt data center for regional compliance.
+Customer data is retained for 90 days after account cancellation before permanent deletion, unless
+the customer requests immediate deletion in writing.
+
+Customer Support SLA
+Starter plan customers receive email support with a target first response time of 2 business days.
+Business plan customers receive priority email and chat support with a target first response time
+of 4 business hours. Enterprise customers receive 24/7 phone, chat, and email support with a
+guaranteed first response time of 1 hour for critical (Severity 1) issues. All support tickets can
+be tracked through the Globex status portal, and recurring critical incidents are followed by a
+written postmortem within 5 business days.
+
+Onboarding and Integrations
+New Business and Enterprise customers are assigned an onboarding specialist for their first 30
+days, including a kickoff call and a custom implementation checklist. Globex Cloud Suite offers
+native integrations with Slack, Google Workspace, Microsoft 365, and Salesforce, as well as a
+public REST API and webhooks for custom integrations. API rate limits are 100 requests per minute
+on the Business plan and 1,000 requests per minute on the Enterprise plan.
+
+Uptime and Service Credits
+Globex Cloud Suite targets 99.9% monthly uptime for Business and Enterprise customers, excluding
+scheduled maintenance windows announced at least 48 hours in advance. If monthly uptime falls
+below 99.9%, affected customers automatically receive service credits equal to 10% of that month's
+subscription fee; credits increase to 25% if uptime falls below 99.0%. Service credits are applied
+automatically to the customer's next invoice and do not require a support ticket to be filed.
